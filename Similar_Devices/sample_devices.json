@@ -1,0 +1,34 @@
+[
+  {
+    "id": "K230123",
+    "source": "openFDA",
+    "device_name": "Portable ECG Monitor",
+    "intended_use": "For recording and wireless transmission of ECG signals in ambulatory patients.",
+    "full_summary": "The device is intended to monitor cardiac rhythm continuously, detect arrhythmia, and transmit data wirelessly for physician review.",
+    "manufacturer": "CardioSense Inc.",
+    "product_code": "DRO",
+    "k_number": "K230123",
+    "model_number": "ECG-Wave100",
+    "clearance_date": "2023-06-14",
+    "clearance_type": "Traditional",
+    "fda_summary_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230123.pdf",
+    "ifu_url": "https://cardiosense.com/manuals/ecg-wave100.pdf",
+    "keywords": ["ecg", "portable", "wireless", "arrhythmia"]
+  },
+  {
+    "id": "K231045",
+    "source": "openFDA",
+    "device_name": "Implantable Cardiac Pacemaker",
+    "intended_use": "For maintaining cardiac rhythm in patients with bradycardia.",
+    "full_summary": "Implantable device delivering electrical pulses to the heart to maintain adequate heart rate, includes wireless programmability.",
+    "manufacturer": "MedHeart Corp.",
+    "product_code": "DQZ",
+    "k_number": "K231045",
+    "model_number": "HeartPulse-RX",
+    "clearance_date": "2023-10-05",
+    "clearance_type": "Special",
+    "fda_summary_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231045.pdf",
+    "ifu_url": "https://medheart.com/ifu/heartpulse-rx.pdf",
+    "keywords": ["pacemaker", "implantable", "cardiac", "wireless"]
+  }
+]
